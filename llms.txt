@@ -1,0 +1,11 @@
+# MikroTik New Device Gate
+
+> Hold every new device on a MikroTik network until you approve it, using the RouterOS 7 REST API.
+
+- README.md: purpose, setup and limits
+- config.example.json
+- test_tool.py
+- tool.py
+
+Limits: IPv4 only. A new device has network access until the next check. Phones with random MAC addresses count as new after each change. Devices on the same switch or Wi-Fi can still reach each other.
+What it touches: Adds and removes entries in one address list on your router. It touches only entries that carry its own comment.

@@ -1,0 +1,8 @@
+{
+  "router_url": "https://192.0.2.1",
+  "ca_file": "router-ca.crt",
+  "user": "device-gate",
+  "dhcp_server": "defconf",
+  "address_list": "new-devices",
+  "notify_command": ["python3", "send_message.py"]
+}
